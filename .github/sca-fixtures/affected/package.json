@@ -1,0 +1,8 @@
+{
+  "name": "sca-gate-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "hot-formula-parser": "3.0.0"
+  }
+}
